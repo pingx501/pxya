@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | ปิยวัฒน์ สิตตะพงษ์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{head:['Prompt','sans-serif'],body:['Sarabun','sans-serif']}}}}</script>
+</head>
+<body class="bg-white text-zinc-800 font-body min-h-screen flex flex-col">
+
+<!-- Navbar (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b-2 border-red-600">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-bold text-lg text-zinc-900">ปิยวัฒน์ <span class="text-red-600">Portfolio</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-head ml-auto">
+        <a href="index.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-red-600 border-b-2 border-red-600 py-1 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ติดต่อ</a>
+        </nav>
+    <button id="menuBtn" class="md:hidden text-zinc-900 p-2 ml-auto" aria-label="เปิดเมนู">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 font-head text-sm border-t border-zinc-200">
+        <a href="index.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-red-600 border-b-2 border-red-600 block py-2 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ติดต่อ</a>
+        </nav>
+</header>
+
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-14">
+  <h1 class="font-head font-bold text-3xl text-zinc-900">กิจกรรมและเกียรติบัตร</h1>
+  <h2 class="font-head font-semibold text-xl text-red-600 mt-8 mb-4">แกลเลอรีกิจกรรม</h2>
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-4"><img src="https://picsum.photos/seed/act1/600/600" data-full="https://picsum.photos/seed/act1/1400/1000" alt="ค่ายวิชาการวิศวกรรม" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in border border-zinc-200 hover:border-red-600"><img src="https://picsum.photos/seed/act2/600/600" data-full="https://picsum.photos/seed/act2/1400/1000" alt="กิจกรรมจิตอาสาพัฒนาชุมชน" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in border border-zinc-200 hover:border-red-600"><img src="https://picsum.photos/seed/act3/600/600" data-full="https://picsum.photos/seed/act3/1400/1000" alt="ทัศนศึกษาโครงการก่อสร้าง" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in border border-zinc-200 hover:border-red-600"><img src="https://picsum.photos/seed/act4/600/600" data-full="https://picsum.photos/seed/act4/1400/1000" alt="แข่งขันทักษะวิชาการ" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in border border-zinc-200 hover:border-red-600"><img src="https://picsum.photos/seed/act5/600/600" data-full="https://picsum.photos/seed/act5/1400/1000" alt="กิจกรรมกีฬาสี" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in border border-zinc-200 hover:border-red-600"><img src="https://picsum.photos/seed/act6/600/600" data-full="https://picsum.photos/seed/act6/1400/1000" alt="ค่ายอาสาพัฒนาชนบท" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in border border-zinc-200 hover:border-red-600"></div>
+  <h2 class="font-head font-semibold text-xl text-red-600 mt-12 mb-4">เกียรติบัตร</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5"><img src="https://picsum.photos/seed/cert1/800/600" data-full="https://picsum.photos/seed/cert1/1600/1200" alt="เกียรติบัตรค่ายวิชาการ" class="lb w-full aspect-[4/3] object-cover rounded-lg cursor-zoom-in border border-red-200 hover:border-red-500"><img src="https://picsum.photos/seed/cert2/800/600" data-full="https://picsum.photos/seed/cert2/1600/1200" alt="เกียรติบัตรการแข่งขันคณิตศาสตร์" class="lb w-full aspect-[4/3] object-cover rounded-lg cursor-zoom-in border border-red-200 hover:border-red-500"><img src="https://picsum.photos/seed/cert3/800/600" data-full="https://picsum.photos/seed/cert3/1600/1200" alt="เกียรติบัตรจิตอาสา" class="lb w-full aspect-[4/3] object-cover rounded-lg cursor-zoom-in border border-red-200 hover:border-red-500"><img src="https://picsum.photos/seed/cert4/800/600" data-full="https://picsum.photos/seed/cert4/1600/1200" alt="เกียรติบัตรโครงงานวิทยาศาสตร์" class="lb w-full aspect-[4/3] object-cover rounded-lg cursor-zoom-in border border-red-200 hover:border-red-500"></div>
+</section>
+<!-- Lightbox -->
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4 cursor-zoom-out">
+  <img id="lbImg" src="" alt="" class="max-h-full max-w-full object-contain rounded-lg">
+</div>
+</main>
+
+<!-- Footer (เหมือนกันทุกหน้า) -->
+<footer class="bg-zinc-100 border-t border-red-200 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm text-zinc-600">
+    <div>
+      <p class="font-head font-semibold text-zinc-900">นายปิยวัฒน์ สิตตะพงษ์</p>
+      <p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p>มุ่งสู่คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมโยธา</p>
+    </div>
+    <div class="flex flex-wrap gap-x-5 gap-y-1 items-start">
+      <a href="index.html" class="hover:text-red-700">หน้าแรก</a><a href="about.html" class="hover:text-red-700">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-red-700">ผลงาน</a><a href="activities.html" class="hover:text-red-700">กิจกรรมและเกียรติบัตร</a><a href="contact.html" class="hover:text-red-700">ติดต่อ</a>
+    </div>
+  </div>
+  <p class="text-center text-xs text-zinc-500 pb-6">© 2026 ปิยวัฒน์ สิตตะพงษ์</p>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+const lbx=document.getElementById('lightbox');
+document.querySelectorAll('.lb').forEach(i=>i.addEventListener('click',()=>{lbImg.src=i.dataset.full;lbImg.alt=i.alt;lbx.classList.remove('hidden')}));
+lbx.addEventListener('click',()=>lbx.classList.add('hidden'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lbx.classList.add('hidden')});
+</script>
+</body>
+</html>

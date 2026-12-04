@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ประวัติส่วนตัว | ปิยวัฒน์ สิตตะพงษ์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{head:['Prompt','sans-serif'],body:['Sarabun','sans-serif']}}}}</script>
+</head>
+<body class="bg-white text-zinc-800 font-body min-h-screen flex flex-col">
+
+<!-- Navbar (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b-2 border-red-600">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-bold text-lg text-zinc-900">ปิยวัฒน์ <span class="text-red-600">Portfolio</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-head ml-auto">
+        <a href="index.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-red-600 border-b-2 border-red-600 py-1 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ติดต่อ</a>
+        </nav>
+    <button id="menuBtn" class="md:hidden text-zinc-900 p-2 ml-auto" aria-label="เปิดเมนู">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 font-head text-sm border-t border-zinc-200">
+        <a href="index.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-red-600 border-b-2 border-red-600 block py-2 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ติดต่อ</a>
+        </nav>
+</header>
+
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-14 grid md:grid-cols-3 gap-10">
+  <img src="https://picsum.photos/seed/about-study/600/750" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-xl border border-red-300">
+  <div class="md:col-span-2">
+    <h1 class="font-head font-bold text-3xl text-zinc-900">ประวัติส่วนตัว</h1>
+    <p class="mt-4 leading-relaxed">นายปิยวัฒน์ สิตตะพงษ์ กำลังศึกษาที่โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา สนใจงานก่อสร้าง โครงสร้าง และการออกแบบสิ่งที่ใช้งานได้จริงในชีวิตประจำวัน</p>
+    <h2 class="font-head font-semibold text-xl text-red-600 mt-8">การศึกษา</h2>
+    <ul class="mt-3 space-y-2">
+      <li class="bg-zinc-50 border-l-4 border-red-700 p-3">มัธยมศึกษา โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</li>
+      <li class="bg-zinc-50 border-l-4 border-red-700 p-3">เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมโยธา</li>
+      <li class="bg-zinc-50 border-l-4 border-red-700 p-3">เกรดเฉลี่ยสะสม (GPAX): <span class="text-zinc-900 font-semibold">[ใส่ค่า GPAX ของคุณ]</span></li>
+    </ul>
+    <h2 class="font-head font-semibold text-xl text-red-600 mt-8">Statement of Purpose</h2>
+    <p class="mt-3 leading-relaxed text-zinc-700">ผมอยากเป็นวิศวกรโยธาเพราะเชื่อว่าถนน สะพาน และอาคารที่ปลอดภัยทำให้คุณภาพชีวิตของคนทั้งชุมชนดีขึ้น ผมเรียนรู้จากการทำโครงงานและกิจกรรมจิตอาสา และต้องการต่อยอดความรู้ด้านคณิตศาสตร์และฟิสิกส์ให้เป็นการออกแบบที่ใช้ได้จริง [แก้ไขข้อความนี้ให้เป็นเรื่องราวของคุณ]</p>
+  </div>
+</section>
+<section class="max-w-6xl mx-auto px-4 mt-14">
+  <h2 class="font-head font-bold text-2xl text-zinc-900 mb-5">ทักษะความสามารถ</h2>
+  <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><li class="flex items-center gap-3 bg-zinc-50 border border-zinc-200 rounded-md p-3"><span class="text-2xl">📐</span><span>การเขียนแบบและออกแบบเบื้องต้น</span></li><li class="flex items-center gap-3 bg-zinc-50 border border-zinc-200 rounded-md p-3"><span class="text-2xl">🧮</span><span>คณิตศาสตร์และฟิสิกส์</span></li><li class="flex items-center gap-3 bg-zinc-50 border border-zinc-200 rounded-md p-3"><span class="text-2xl">🏗️</span><span>การทำโมเดลและงานประดิษฐ์</span></li><li class="flex items-center gap-3 bg-zinc-50 border border-zinc-200 rounded-md p-3"><span class="text-2xl">💻</span><span>ใช้คอมพิวเตอร์และโปรแกรมนำเสนอ</span></li><li class="flex items-center gap-3 bg-zinc-50 border border-zinc-200 rounded-md p-3"><span class="text-2xl">🤝</span><span>ทำงานเป็นทีมและภาวะผู้นำ</span></li><li class="flex items-center gap-3 bg-zinc-50 border border-zinc-200 rounded-md p-3"><span class="text-2xl">🗣️</span><span>การนำเสนอและสื่อสาร</span></li></ul>
+</section>
+</main>
+
+<!-- Footer (เหมือนกันทุกหน้า) -->
+<footer class="bg-zinc-100 border-t border-red-200 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm text-zinc-600">
+    <div>
+      <p class="font-head font-semibold text-zinc-900">นายปิยวัฒน์ สิตตะพงษ์</p>
+      <p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p>มุ่งสู่คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมโยธา</p>
+    </div>
+    <div class="flex flex-wrap gap-x-5 gap-y-1 items-start">
+      <a href="index.html" class="hover:text-red-700">หน้าแรก</a><a href="about.html" class="hover:text-red-700">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-red-700">ผลงาน</a><a href="activities.html" class="hover:text-red-700">กิจกรรมและเกียรติบัตร</a><a href="contact.html" class="hover:text-red-700">ติดต่อ</a>
+    </div>
+  </div>
+  <p class="text-center text-xs text-zinc-500 pb-6">© 2026 ปิยวัฒน์ สิตตะพงษ์</p>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+</script>
+</body>
+</html>

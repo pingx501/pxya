@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | ปิยวัฒน์ สิตตะพงษ์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{head:['Prompt','sans-serif'],body:['Sarabun','sans-serif']}}}}</script>
+</head>
+<body class="bg-white text-zinc-800 font-body min-h-screen flex flex-col">
+
+<!-- Navbar (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b-2 border-red-600">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-bold text-lg text-zinc-900">ปิยวัฒน์ <span class="text-red-600">Portfolio</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-head ml-auto">
+        <a href="index.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-red-600 border-b-2 border-red-600 py-1 transition-colors">ติดต่อ</a>
+        </nav>
+    <button id="menuBtn" class="md:hidden text-zinc-900 p-2 ml-auto" aria-label="เปิดเมนู">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 font-head text-sm border-t border-zinc-200">
+        <a href="index.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-red-600 border-b-2 border-red-600 block py-2 transition-colors">ติดต่อ</a>
+        </nav>
+</header>
+
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-14">
+  <h1 class="font-head font-bold text-3xl text-zinc-900">ติดต่อ</h1>
+  <div class="grid md:grid-cols-2 gap-10 mt-8">
+    <div>
+      <ul class="space-y-3"><li class="flex items-center gap-4 bg-zinc-50 border border-zinc-200 rounded-md p-4"><span class="text-2xl">✉️</span><div><p class="text-sm text-zinc-600">อีเมล</p><p class="text-zinc-900 font-semibold">your.email@example.com</p></div></li><li class="flex items-center gap-4 bg-zinc-50 border border-zinc-200 rounded-md p-4"><span class="text-2xl">📞</span><div><p class="text-sm text-zinc-600">โทรศัพท์</p><p class="text-zinc-900 font-semibold">0XX-XXX-XXXX</p></div></li><li class="flex items-center gap-4 bg-zinc-50 border border-zinc-200 rounded-md p-4"><span class="text-2xl">💬</span><div><p class="text-sm text-zinc-600">Line</p><p class="text-zinc-900 font-semibold">@your_line_id</p></div></li><li class="flex items-center gap-4 bg-zinc-50 border border-zinc-200 rounded-md p-4"><span class="text-2xl">📷</span><div><p class="text-sm text-zinc-600">Instagram</p><p class="text-zinc-900 font-semibold">@your_instagram</p></div></li></ul>
+      <div class="mt-6 flex items-center gap-4">
+        <img src="https://picsum.photos/seed/qr-line/300/300" alt="QR Code Line" class="w-36 aspect-square object-cover rounded-lg border-2 border-red-700">
+        <p class="text-sm text-zinc-600">สแกน QR Code เพื่อเพิ่มเพื่อนใน Line</p>
+      </div>
+    </div>
+    <form id="cForm" class="space-y-4 bg-zinc-100 border border-red-200 rounded-xl p-6">
+      <div><label class="block text-sm mb-1" for="n">ชื่อ</label><input id="n" required class="w-full bg-white border border-zinc-300 focus:border-red-600 focus:outline-none rounded-md px-4 py-2 text-zinc-900"></div>
+      <div><label class="block text-sm mb-1" for="e">อีเมล</label><input id="e" type="email" required class="w-full bg-white border border-zinc-300 focus:border-red-600 focus:outline-none rounded-md px-4 py-2 text-zinc-900"></div>
+      <div><label class="block text-sm mb-1" for="m">ข้อความ</label><textarea id="m" rows="5" required class="w-full bg-white border border-zinc-300 focus:border-red-600 focus:outline-none rounded-md px-4 py-2 text-zinc-900"></textarea></div>
+      <button class="bg-red-700 hover:bg-red-600 text-white font-head px-6 py-3 rounded-md">ส่งข้อความ</button>
+      <p id="ok" class="hidden text-red-700 text-sm">ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อครับ</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- Footer (เหมือนกันทุกหน้า) -->
+<footer class="bg-zinc-100 border-t border-red-200 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm text-zinc-600">
+    <div>
+      <p class="font-head font-semibold text-zinc-900">นายปิยวัฒน์ สิตตะพงษ์</p>
+      <p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p>มุ่งสู่คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมโยธา</p>
+    </div>
+    <div class="flex flex-wrap gap-x-5 gap-y-1 items-start">
+      <a href="index.html" class="hover:text-red-700">หน้าแรก</a><a href="about.html" class="hover:text-red-700">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-red-700">ผลงาน</a><a href="activities.html" class="hover:text-red-700">กิจกรรมและเกียรติบัตร</a><a href="contact.html" class="hover:text-red-700">ติดต่อ</a>
+    </div>
+  </div>
+  <p class="text-center text-xs text-zinc-500 pb-6">© 2026 ปิยวัฒน์ สิตตะพงษ์</p>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+cForm.addEventListener('submit',e=>{e.preventDefault();ok.classList.remove('hidden');cForm.reset()});
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | ปิยวัฒน์ สิตตะพงษ์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{head:['Prompt','sans-serif'],body:['Sarabun','sans-serif']}}}}</script>
+</head>
+<body class="bg-white text-zinc-800 font-body min-h-screen flex flex-col">
+
+<!-- Navbar (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b-2 border-red-600">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-bold text-lg text-zinc-900">ปิยวัฒน์ <span class="text-red-600">Portfolio</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-head ml-auto">
+        <a href="index.html" class="text-red-600 border-b-2 border-red-600 py-1 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-zinc-700 hover:text-red-700 py-1 transition-colors">ติดต่อ</a>
+        </nav>
+    <button id="menuBtn" class="md:hidden text-zinc-900 p-2 ml-auto" aria-label="เปิดเมนู">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 font-head text-sm border-t border-zinc-200">
+        <a href="index.html" class="text-red-600 border-b-2 border-red-600 block py-2 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-zinc-700 hover:text-red-700 block py-2 transition-colors">ติดต่อ</a>
+        </nav>
+</header>
+
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-14 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+    <h1 class="font-head font-bold text-4xl md:text-5xl text-zinc-900 leading-tight">สวัสดีครับ<br>ผม <span class="text-red-600">นายปิยวัฒน์ สิตตะพงษ์</span></h1>
+    <p class="mt-5 text-zinc-700 text-lg leading-relaxed">นักเรียนโรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา มุ่งมั่นเข้าศึกษาต่อคณะวิศวกรรมศาสตร์ สาขาวิศวกรรมโยธา เว็บไซต์นี้รวบรวมผลงานและกิจกรรมของผมไว้ในที่เดียว</p>
+    <div class="mt-7 flex flex-wrap gap-3 font-head">
+      <a href="projects.html" class="bg-red-700 hover:bg-red-600 text-white px-6 py-3 rounded-md">ดูผลงาน</a>
+      <a href="contact.html" class="border border-red-700 text-red-700 hover:bg-red-50 px-6 py-3 rounded-md">ติดต่อผม</a>
+    </div>
+  </div>
+  <img src="image/โปรไฟล์.jpg" alt="รูปโปรไฟล์ นายปิยวัฒน์ สิตตะพงษ์" class="w-full max-w-md mx-auto aspect-square object-cover rounded-2xl border-4 border-red-700">
+</section>
+<section class="max-w-6xl mx-auto px-4 mt-20">
+  <div class="flex items-end justify-between mb-6">
+    <h2 class="font-head font-bold text-2xl text-zinc-900">ผลงานเด่น</h2>
+    <a href="projects.html" class="text-red-700 hover:text-red-800 text-sm">ดูทั้งหมด</a>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="bg-zinc-50 border border-zinc-200 rounded-lg overflow-hidden hover:border-red-700 transition-colors">
+      <img src="image/กิจจกรรม.jpg" alt="แบบจำลองสะพานจากไม้ไอศกรีม" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-head font-semibold text-zinc-900">แบบจำลองสะพานจากไม้ไอศกรีม</h3><p class="text-sm text-zinc-600 mt-1">ออกแบบและทดสอบรับน้ำหนักสะพานจำลอง วิเคราะห์แรงดึงและแรงอัดของโครงข้อหมุน</p></div>
+    </article>
+    <article class="bg-zinc-50 border border-zinc-200 rounded-lg overflow-hidden hover:border-red-700 transition-colors">
+      <img src="image/กิจกรรม2.jpg" alt="โครงงานวิทยาศาสตร์: คอนกรีตผสมวัสดุเหลือใช้" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-head font-semibold text-zinc-900">โครงงานวิทยาศาสตร์: คอนกรีตผสมวัสดุเหลือใช้</h3><p class="text-sm text-zinc-600 mt-1">ศึกษากำลังอัดของคอนกรีตเมื่อผสมวัสดุรีไซเคิลในสัดส่วนต่างกัน</p></div>
+    </article>
+    <article class="bg-zinc-50 border border-zinc-200 rounded-lg overflow-hidden hover:border-red-700 transition-colors">
+      <img src="image/รด..jpg" alt="ออกแบบบ้านต้นแบบประหยัดพลังงาน" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-head font-semibold text-zinc-900">ออกแบบบ้านต้นแบบประหยัดพลังงาน</h3><p class="text-sm text-zinc-600 mt-1">เขียนแบบและทำโมเดลบ้านที่ระบายอากาศดีสำหรับภูมิอากาศร้อนชื้น</p></div>
+    </article>
+  </div>
+</section>
+</main>
+
+<!-- Footer (เหมือนกันทุกหน้า) -->
+<footer class="bg-zinc-100 border-t border-red-200 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm text-zinc-600">
+    <div>
+      <p class="font-head font-semibold text-zinc-900">นายปิยวัฒน์ สิตตะพงษ์</p>
+      <p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p>มุ่งสู่คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมโยธา</p>
+    </div>
+    <div class="flex flex-wrap gap-x-5 gap-y-1 items-start">
+      <a href="index.html" class="hover:text-red-700">หน้าแรก</a><a href="about.html" class="hover:text-red-700">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-red-700">ผลงาน</a><a href="activities.html" class="hover:text-red-700">กิจกรรมและเกียรติบัตร</a><a href="contact.html" class="hover:text-red-700">ติดต่อ</a>
+    </div>
+  </div>
+  <p class="text-center text-xs text-zinc-500 pb-6">© 2026 ปิยวัฒน์ สิตตะพงษ์</p>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+</script>
+</body>
+</html>
